@@ -1,0 +1,44 @@
+body {
+    background-color: #ddd;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.palette {
+    width: 65%;
+    margin: auto;
+}
+
+/* Common box style */
+.box {
+    height: 45px;
+    position: relative;
+}
+
+/* Corner text like reference image */
+.box span {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Blue shades (Alkaline) */
+.blue { background-color: rgba(0, 120, 255, 1); }
+.blue.light { background-color: rgba(0, 120, 255, 0.85); }
+.blue.lighter { background-color: rgba(0, 120, 255, 0.65); }
+.blue.lightest { background-color: rgba(0, 120, 255, 0.45); }
+
+/* Neutral */
+.neutral {
+    background-color: #2ecc71;
+}
+
+/* Pink shades (Acidic) */
+.pink { background-color: rgba(255, 0, 102, 1); }
+.pink.light { background-color: rgba(255, 0, 102, 0.85); }
+.pink.lighter { background-color: rgba(255, 0, 102, 0.65); }
+.pink.lightest { background-color: rgba(255, 0, 102, 0.45); }
